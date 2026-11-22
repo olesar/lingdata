@@ -12,7 +12,8 @@ __AntConc__ -- корпусный менеджер
 * Постройте частотный список слов романа (вкладка **Word List**, нажмите кнопку Start). Кликнув на слово, вы сможете попасть в конкорданс, построенный для этого слова.  
 * В Word List отсортируйте частотный список по алфавиту (Sort by Word внизу страницы).  
 * Постройте частотный список двух-, трех- и т.д. -словных словосочетаний (вкладка **Cluster/N-Grams**, поставьте галочку на N-Grams, укажите, сколько слов в ngram-е вы хотите видеть, например, Min:3, Max:3, установите порог вхождений в корпусе, например, 10). Кликнув на n-грам, вы также можете попасть в его конкорданс.  
-* Постройте списки коллокатов выбранного вами слова (вкладка **Collocates**), указав границы окна справа / слева.  
+* Постройте списки коллокатов выбранного вами слова (вкладка **Collocates**), указав границы окна справа / слева.
+* Сохраните результаты поиска, нажав File > Save Current Tab Settings.
 
 #### Работа с размеченными файлами 
 
@@ -66,13 +67,12 @@ Use raw files -- Add files
 * Log-Likelihood (LL-score, G2) - ближе к T-Score и больше понижает в рейтиге высокочастотные слова. Превосходит T-Score по соотношению точность/полнота, как показывает ряд исследований для английского языка.    
 В целом, идеальной метрики для поиска коллокатов не существует. Для разных языков, корпусов разного размера и жанра, типа коллокаций та или иная метрика может быть лучше или хуже.  
 
-<img src="https://raw.githubusercontent.com/olesar/lingdata/gh-pages/fig/antconc_1.png" width = "800"/>
 
 #### Поиск с использованием регулярных выражений  
 
 * Конкордансы и частотные списки можно строить с использованием Regex в Search Term. Например, `\w+ну` найдет любое слово, содержащее -_ну_, но не частицу _ну_. Вот так я предполагаю найти все глаголы на _-ну-_.
 
-<img src="https://raw.githubusercontent.com/olesar/lingdata/gh-pages/fig/antconc_6.png" width = "800"/>
+<img src="https://raw.githubusercontent.com/olesar/lingdata/gh-pages/fig/antconc_1.png" width = "800"/>
 
 `э+ ` (второй символ - плюсик, третий - пробел) позволит найти _э_, _ээ_, _эээ_ (AntConc по умолчанию считает пробел маркером конца слова).  
 
@@ -80,7 +80,7 @@ Use raw files -- Add files
 #### Материал для работы на семинаре
 [зеркало со всеми материалами](https://disk.yandex.ru/d/QoZPtWuZ_raV1Q)  
 
-Анна Каренина: [plain text](https://drive.google.com/file/d/0B6-5pzCmb8MOVFBjajZJUHhNNmM/view?usp=sharing), [xml](https://drive.google.com/file/d/0B6-5pzCmb8MOTktNVlpjaDdOY2M/view?usp=sharing), [lemma_POS](https://disk.yandex.ru/d/kQ1dA7miJva6qw)  
+Анна Каренина: [plain text], [xml], [lemma_POS](https://disk.yandex.ru/d/kQ1dA7miJva6qw)  
 
 Война и Мир, т. 1: [plain text](https://github.com/olesar/lingdata/blob/gh-pages/data/TolstoyVojnaIMir1.txt)
 

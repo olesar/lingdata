@@ -14,7 +14,36 @@
 
 Д/з: [Сбор и первичная расшифровка материала](hw/hw3-getdata.md)
 
+#### 4. ELAN. Разметка ЭДЕ, токенизация, морфологическая разметка. [Практикум 4](practicum-elan-textgrid.md)  
+
+Д/з: [Расшифровка материала. Частеречная разметка](hw/hw4-elan-tokens.md)
+
+#### 5. ELAN. Разметка жестов. [Практикум 5](practicum-elan-gestures.md)  
+
+Д/з: [Расшифровка материала. Жесты](hw/hw5-elan-gestures.md)
+
+##### Проект 1 модуля - [project.md](assessment/project.md). Срок сдачи - 15.11 (вс) в 23:59.
+
+#### 6. Web-корпуса. Aranea. Язык запросов CQL [Практикум 6](practicum-web-corpora.md)
+
+Д/з: [Поиск в Aranea и НКРЯ](https://forms.gle/7uf8uSmG7VDGLWJq9)  
+
+#### 7. Конкордансеры. AntConc. [Практикум 7](practicum-antconc.md)
+Д/з: [AntConc](https://docs.google.com/forms/d/e/1FAIpQLSeJNTT8LOf8cbLuuU4NDjI2Hbcb2NdI7tKAikr2epulVygEQA/viewform?usp=sharing&ouid=100389563454022667310)
+
+#### 8. Анализ выдачи из корпуса (работа в табличном редакторе) [Практикум 8](practicum-spreadsheets.md) [видео](https://disk.yandex.ru/i/v2T4N3AaXPS8kQ)
+Д/з: [Сводные таблицы](https://forms.gle/xHCzAnZ4cYmuFPNQ7)
+
+#### 9. Объединение данных из нескольких таблиц. Интерпретация значимости наблюдений. [Практикум 9](practicum-spreadsheets-merging.md), [Котики VS. роботы](https://docs.google.com/spreadsheets/d/1n73pj4khl5ze9fyyC6QVYDDLFPlrWbXT4YY0_aiPSBo/edit?usp=sharing)
+
+
+#### Контрольная работа 
+[материалы для подготовки](assessment/test-drill.md) 
+
+[Экзамен](https://github.com/olesar/lingdata/blob/gh-pages/assessment/exam_project.md)
 
 ### Лекции
 
 1. Кодировки, форматы и структурированное представление текста [презентация1.pdf](lectures/1TextFormats1.pdf), [презентация2.md](lectures/2TextFormats.md)
+2. Разметка мультимедийных данных [презентация.pdf](3Multimodal.pdf)
+
