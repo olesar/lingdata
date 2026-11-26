@@ -36,6 +36,10 @@
 
 #### 9. Объединение данных из нескольких таблиц. Интерпретация значимости наблюдений. [Практикум 9](practicum-spreadsheets-merging.md), [Котики VS. роботы](https://docs.google.com/spreadsheets/d/1n73pj4khl5ze9fyyC6QVYDDLFPlrWbXT4YY0_aiPSBo/edit?usp=sharing)
 
+Д/з: [Объединение нескольких таблиц](hw/hw9_spreadsheets-merging.md)
+
+#### 10. Fieldworks [Практикум 10](https://github.com/olesar/lingdata/blob/gh-pages/practicum-fieldworks.md)
+Д/з нет :)
 
 #### Контрольная работа 
 [материалы для подготовки](assessment/test-drill.md) 
