@@ -24,7 +24,7 @@
 ## Что нужно делать:
 **Шаг 1.**
 
-Добавим в таблицу `sounds` столбец c номером строки, на которой информант (id) стоит в таблице `english`. 
+Добавим в таблицу `sounds` столбец c номером строки, на которой информант (id) стоит в таблице `english` (столбец G на рисунке ниже). 
 
 ![4](https://raw.githubusercontent.com/olesar/lingdata/gh-pages/fig/merge_4.png)
 
@@ -38,7 +38,7 @@
 Сделаем это с помощью формулы `=ПОИСКПОЗ(...)` (в английской версии `=MATCH(...)`).   
 В Excel эту формулу можно найти на вкладке Формулы в разделе "Ссылки и массивы".   
 
-![5](https://github.com/ElizavetaKuzmenko/Programming-and-computer-instruments/blob/master/images/4.png)
+![5](https://raw.githubusercontent.com/olesar/lingdata/gh-pages/fig/excel_func.jpg)
 
 В окне вставки формул укажем три аргумента:
   * Искомое_значение: кликните на ячейку с id информанта.
