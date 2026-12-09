@@ -2,7 +2,7 @@
 
 __AntConc__ -- корпусный менеджер
 
-* [Страница программы](http://www.laurenceanthony.net/software/antconc/), где её можно скачать и посмотреть инструкции
+* [Страница программы](http://www.laurenceanthony.net/software/antconc/), где её можно скачать и посмотреть инструкции [Зеркало](https://disk.yandex.ru/d/4ZRp7UMTfnSZNQ)
 
 #### Знакомство с основными функциями
 
