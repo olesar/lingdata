@@ -71,7 +71,7 @@
 
 Ключевые слова для поиска: regex, regexp, регулярные выражения.
 
-[Материалы семинара по регулярным выражениям](https://github.com/olesar/lingdata/blob/gh-pages/3RegExp.md)
+[Материалы семинара по регулярным выражениям](https://github.com/olesar/lingdata/blob/gh-pages/old/3RegExp.md) 
 
 [Очень подробный справочник](https://www.regular-expressions.info)
 
